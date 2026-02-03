@@ -44,3 +44,13 @@ collaborate (see also: git help workflows)
 concept guides. See 'git help <command>' or 'git help <concept>'
 to read about a specific subcommand or concept.
 See 'git help git' for an overview of the system.
+ El volumen de la unidad C no tiene etiqueta.
+ El n£mero de serie del volumen es: E872-67F0
+
+ Directorio de C:\proyecto
+
+03/02/2026  16:46    <DIR>          .
+03/02/2026  16:46             2.246 fichero3.txt
+03/02/2026  16:29               630 ficheronuevo.txt
+               2 archivos          2.876 bytes
+               1 dirs  918.852.050.944 bytes libres
