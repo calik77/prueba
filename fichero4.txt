@@ -1,0 +1,13 @@
+ El volumen de la unidad C no tiene etiqueta.
+ El n£mero de serie del volumen es: E872-67F0
+
+ Directorio de C:\proyecto
+
+03/02/2026  17:03    <DIR>          .
+03/02/2026  16:55                23 .gitignore
+03/02/2026  16:49             2.616 fichero3.txt
+03/02/2026  17:03                 0 fichero4.txt
+03/02/2026  16:29               630 ficheronuevo.txt
+03/02/2026  16:55               465 traza.log
+               5 archivos          3.734 bytes
+               1 dirs  918.846.226.432 bytes libres
